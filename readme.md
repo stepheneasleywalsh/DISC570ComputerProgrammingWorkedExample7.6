@@ -1,0 +1,1 @@
+You should try not to use more than one IF, instead used IF, ELSE IF and ELSE. DO NOT have three IFs, instead have just one.
